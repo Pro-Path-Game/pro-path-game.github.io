@@ -25,6 +25,8 @@ nav .brand img{width:36px;height:36px;border-radius:9px}
 .hero h1{font-size:clamp(44px,6.6vw,84px);letter-spacing:-.01em}
 .hero p{font-size:clamp(18px,1.6vw,21px);line-height:1.5;margin-top:20px;max-width:30em;font-weight:500}
 .btn{display:inline-block;margin-top:28px;background:var(--seam);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 26px;border-radius:12px}
+.btn+.btn{margin-top:12px}
+.btn:not(:last-of-type){margin-right:10px}
 .btn:hover{background:#000}
 .hero .note{font-size:15px;margin-top:14px}
 .phones{display:flex;justify-content:center;gap:18px;height:clamp(380px,44vw,560px)}
